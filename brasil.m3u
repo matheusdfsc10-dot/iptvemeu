@@ -77,8 +77,6 @@ https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8
 https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8
 #EXTINF:-1 tvg-id="RecordTVSaoPaulo.br@SD" tvg-name="RecordTV Sao Paulo [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Sao Paulo [720p]
 https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RedeBrasil.br@SD" tvg-name="Rede Brasil [1080p]" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="🇧🇷 Abertos e Regionais",Rede Brasil [1080p]
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br@SD" tvg-name="Rede CNT Rio de Janeiro [720p]" tvg-logo="https://i.imgur.com/jcasAmw.png" group-title="🇧🇷 Abertos e Regionais",Rede CNT Rio de Janeiro [720p]
 http://170.84.165.204/CNT_HD/index.m3u8
 #EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-name="Rede Familia [720p]" tvg-logo="https://i.imgur.com/7KVFCrQ.png" group-title="🇧🇷 Abertos e Regionais",Rede Familia [720p]
@@ -328,8 +326,6 @@ https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 https://umatv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br@SD" tvg-name="Canal Rural [720p]" tvg-logo="https://i.imgur.com/w9R9IIX.png" group-title="🇧🇷 Documentários e Natureza",Canal Rural [720p]
 http://186.219.52.187/canal_rural/index.m3u8
-#EXTINF:-1 tvg-id="FishTV.br@SD" tvg-name="Fish TV [720p]" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" group-title="🇧🇷 Documentários e Natureza",Fish TV [720p]
-http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="History.br@SD" tvg-name="History [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="🇧🇷 Documentários e Natureza",History [720p]
 http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br@SD" tvg-name="Terra Viva [720p]" tvg-logo="https://i.imgur.com/wnYsE3O.png" group-title="🇧🇷 Documentários e Natureza",Terra Viva [720p]
@@ -342,8 +338,6 @@ https://live.kpoptv.top/cdn/index.m3u8
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 #EXTINF:-1 tvg-id="AgroCanal.br@SD" tvg-name="AgroCanal [720p]" tvg-logo="https://i.imgur.com/5XyopHf.png" group-title="🇧🇷 Educativos e Públicos",AgroCanal [720p]
 http://186.219.52.187/agro_canal/index.m3u8
-#EXTINF:-1 tvg-id="Arte1.br@SD" tvg-name="Arte 1 [720p]" tvg-logo="https://i.imgur.com/Ivnk7A6.png" group-title="🇧🇷 Educativos e Públicos",Arte 1 [720p]
-http://170.83.16.50/ARTE_1/index.m3u8
 #EXTINF:-1 tvg-id="BemMaisTV.br@HD" tvg-name="Bem Mais TV [1080p]" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="🇧🇷 Educativos e Públicos",Bem Mais TV [1080p]
 #EXTVLCOPT:http-referrer=https://bemmaistv.com.br/
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
@@ -407,7 +401,7 @@ https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-id="TVPadreCicero.br@SD" tvg-name="TV Padre Cicero [720p]" tvg-logo="https://i.imgur.com/Y7b29VG.png" group-title="🇧🇷 Religiosos",TV Padre Cicero [720p]
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPaiEterno.br@SD" tvg-name="TV Pai Eterno [720p]" tvg-logo="https://i.imgur.com/iuoXchN.png" group-title="🇧🇷 Religiosos",TV Pai Eterno [720p]
-https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
+http://186.219.52.187/pai_eterno/index.m3u8
 #EXTINF:-1 tvg-id="TVTerceiroAnjo.br@SD" tvg-name="TV Terceiro Anjo [360p]" tvg-logo="https://i.imgur.com/PExKWNv.png" group-title="🇧🇷 Religiosos",TV Terceiro Anjo [360p]
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUniversal.br@SD" tvg-name="TV Universal [480p]" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="🇧🇷 Religiosos",TV Universal [480p]
@@ -451,8 +445,6 @@ https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
 https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ManaTserkovOnlayn.pt@SD" tvg-name="Mana Tserkov' Onlayn [1080p]" tvg-logo="https://i.imgur.com/PruXLqS.png" group-title="🇵🇹 Portugal",Mana Tserkov' Onlayn [1080p]
 https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.pt@SD" tvg-name="Nickelodeon [1080p]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="🇵🇹 Portugal",Nickelodeon [1080p]
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
 #EXTINF:-1 tvg-id="NPCRadioeTV.pt@SD" tvg-name="NPC Radio e TV [720p]" tvg-logo="https://i.imgur.com/mw1lYWE.png" group-title="🇵🇹 Portugal",NPC Radio e TV [720p]
 https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8
 #EXTINF:-1 tvg-id="ONFM.pt@SD" tvg-name="ON FM [720p]" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" group-title="🇵🇹 Portugal",ON FM [720p]
@@ -549,8 +541,6 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America (Brazil) [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🌍 Outros em português",Cartoon Network Latin America (Brazil) [720p]
 http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Portugal" tvg-name="Cartoon Network Western Europe (Portugal) [1080p]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🌍 Outros em português",Cartoon Network Western Europe (Portugal) [1080p]
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="Discovery Kids Latin America (Brazil) [720p]" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="🌍 Outros em português",Discovery Kids Latin America (Brazil) [720p]
 http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@Brazil" tvg-name="Discovery World (Brazil) [720p]" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="🌍 Outros em português",Discovery World (Brazil) [720p]
