@@ -61,22 +61,10 @@ https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
 #EXTINF:-1 tvg-id="Record.br@SD" tvg-name="Record [720p]" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="🇧🇷 Abertos e Regionais",Record [720p]
 http://170.84.165.204/Record_HD/index.m3u8
-#EXTINF:-1 tvg-id="RecordRS.br@SD" tvg-name="Record RS [720p]" tvg-logo="https://i.imgur.com/JLQWoNc.png" group-title="🇧🇷 Abertos e Regionais",Record RS [720p]
-https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVBelem.br@SD" tvg-name="RecordTV Belem [720p]" tvg-logo="https://i.imgur.com/gEEiN10.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Belem [720p]
-https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVBrasilia.br@SD" tvg-name="RecordTV Brasilia [720p]" tvg-logo="https://i.imgur.com/PZMas8Y.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Brasilia [720p]
-https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVGoias.br@SD" tvg-name="RecordTV Goias [720p]" tvg-logo="https://i.imgur.com/Fdoax1M.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Goias [720p]
-https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8
 #EXTINF:-1 tvg-id="RecordTVInteriorSP.br@SD" tvg-name="RecordTV Interior SP" tvg-logo="https://i.imgur.com/VcHy0fu.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
-#EXTINF:-1 tvg-id="RecordTVItapoan.br@SD" tvg-name="RecordTV Itapoan [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/13/Logotipo_da_RecordTV_Itapoan.png/500px-Logotipo_da_RecordTV_Itapoan.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Itapoan [720p]
-https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8
-#EXTINF:-1 tvg-id="RecordTVRio.br@SD" tvg-name="RecordTV Rio [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/c/ce/Logotipo_da_RecordTV_Rio.png/500px-Logotipo_da_RecordTV_Rio.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Rio [720p]
-https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br@SD" tvg-name="RecordTV Sao Paulo [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="🇧🇷 Abertos e Regionais",RecordTV Sao Paulo [720p]
-https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8
+#EXTINF:-1 tvg-id="RedeBrasil.br@SD" tvg-name="Rede Brasil [1080p]" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="🇧🇷 Abertos e Regionais",Rede Brasil [1080p]
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br@SD" tvg-name="Rede CNT Rio de Janeiro [720p]" tvg-logo="https://i.imgur.com/jcasAmw.png" group-title="🇧🇷 Abertos e Regionais",Rede CNT Rio de Janeiro [720p]
 http://170.84.165.204/CNT_HD/index.m3u8
 #EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-name="Rede Familia [720p]" tvg-logo="https://i.imgur.com/7KVFCrQ.png" group-title="🇧🇷 Abertos e Regionais",Rede Familia [720p]
@@ -121,6 +109,8 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlternativa.br@SD" tvg-name="TV Alternativa [410p]" tvg-logo="https://i.imgur.com/wM9xXhc.png" group-title="🇧🇷 Abertos e Regionais",TV Alternativa [410p]
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
+#EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-name="TV Arapuan [720p]" tvg-logo="https://i.imgur.com/3395A2h.png" group-title="🇧🇷 Abertos e Regionais",TV Arapuan [720p]
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBahia.br@HD" tvg-name="TV Bahia [1080i]" tvg-logo="https://i.imgur.com/sJOrvHg.png" group-title="🇧🇷 Abertos e Regionais",TV Bahia [1080i]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
@@ -144,7 +134,7 @@ https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 #EXTINF:-1 tvg-id="TVComunitaria.br@SD" tvg-name="TV Comunitaria [360p]" tvg-logo="https://i.imgur.com/uxefHY3.png" group-title="🇧🇷 Abertos e Regionais",TV Comunitaria [360p]
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="TVCultura.br@SD" tvg-name="TV Cultura [720p]" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="🇧🇷 Abertos e Regionais",TV Cultura [720p]
-http://170.83.16.50/CULTURA/index.m3u8
+https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 #EXTINF:-1 tvg-id="TVDiarioMacapa.br@SD" tvg-name="TV Diario Macapa [1080p]" tvg-logo="https://i.imgur.com/yAW2Z5j.jpg" group-title="🇧🇷 Abertos e Regionais",TV Diario Macapa [1080p]
 https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDifusao.br@SD" tvg-name="TV Difusao [720p]" tvg-logo="https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png" group-title="🇧🇷 Abertos e Regionais",TV Difusao [720p]
@@ -187,6 +177,8 @@ https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="TVShowFortaleza.br@SD" tvg-name="TV Show Fortaleza [720p]" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" group-title="🇧🇷 Abertos e Regionais",TV Show Fortaleza [720p]
 https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSulBahia.br@SD" tvg-name="TV Sul Bahia [320p]" tvg-logo="https://i.imgur.com/qM6nMWm.png" group-title="🇧🇷 Abertos e Regionais",TV Sul Bahia [320p]
+https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVVilaReal.br@SD" tvg-name="TV Vila Real [720p]" tvg-logo="https://i.imgur.com/Z1uWe7g.png" group-title="🇧🇷 Abertos e Regionais",TV Vila Real [720p]
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCOMMaceio.br@SD" tvg-name="TVCOM Maceio [480p]" tvg-logo="https://i.imgur.com/IE7IZzi.png" group-title="🇧🇷 Abertos e Regionais",TVCOM Maceio [480p]
@@ -231,6 +223,8 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-id="TimesBrasil.br@SD" tvg-name="Times Brasil [720p]" tvg-logo="https://i.ibb.co/yTZgcyQ/timesbr.jpg" group-title="🇧🇷 Notícias",Times Brasil [720p]
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAFolha.br@SD" tvg-name="TV A Folha [720p]" tvg-logo="https://i.imgur.com/I7XGMhj.png" group-title="🇧🇷 Notícias",TV A Folha [720p]
+https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBrusque.br@SD" tvg-name="TV Brusque [720p]" tvg-logo="https://i.imgur.com/J2EAZPS.png" group-title="🇧🇷 Notícias",TV Brusque [720p]
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSimSaoMateus.br@SD" tvg-name="TV Sim Sao Mateus [720p]" tvg-logo="https://i.imgur.com/t5oUK3C.png" group-title="🇧🇷 Notícias",TV Sim Sao Mateus [720p]
@@ -296,6 +290,8 @@ https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8
 https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
 #EXTINF:-1 tvg-id="DumDum.br@SD" tvg-name="DumDum [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" group-title="🇧🇷 Infantil",DumDum [720p]
 http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="NickOnlineBobEsponja.br@HD" tvg-name="NickOnline Bob Esponja" tvg-logo="https://x1colegal.com/nickonlinebobesponja.png" group-title="🇧🇷 Infantil",NickOnline Bob Esponja
+https://bob.x1colegal.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Blitstv.br@SD" tvg-name="Blitstv" tvg-logo="https://i.imgur.com/FO4QTRf.jpeg" group-title="🇧🇷 Variedades",Blitstv
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 #EXTINF:-1 tvg-id="ChromaTV.br@SD" tvg-name="Chroma TV [480p]" tvg-logo="https://i.imgur.com/SnaIMgj.png" group-title="🇧🇷 Variedades",Chroma TV [480p]
@@ -326,6 +322,8 @@ https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 https://umatv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br@SD" tvg-name="Canal Rural [720p]" tvg-logo="https://i.imgur.com/w9R9IIX.png" group-title="🇧🇷 Documentários e Natureza",Canal Rural [720p]
 http://186.219.52.187/canal_rural/index.m3u8
+#EXTINF:-1 tvg-id="FishTV.br@SD" tvg-name="Fish TV [720p]" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" group-title="🇧🇷 Documentários e Natureza",Fish TV [720p]
+http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="History.br@SD" tvg-name="History [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="🇧🇷 Documentários e Natureza",History [720p]
 http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br@SD" tvg-name="Terra Viva [720p]" tvg-logo="https://i.imgur.com/wnYsE3O.png" group-title="🇧🇷 Documentários e Natureza",Terra Viva [720p]
@@ -338,6 +336,8 @@ https://live.kpoptv.top/cdn/index.m3u8
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 #EXTINF:-1 tvg-id="AgroCanal.br@SD" tvg-name="AgroCanal [720p]" tvg-logo="https://i.imgur.com/5XyopHf.png" group-title="🇧🇷 Educativos e Públicos",AgroCanal [720p]
 http://186.219.52.187/agro_canal/index.m3u8
+#EXTINF:-1 tvg-id="Arte1.br@SD" tvg-name="Arte 1 [720p]" tvg-logo="https://i.imgur.com/Ivnk7A6.png" group-title="🇧🇷 Educativos e Públicos",Arte 1 [720p]
+http://170.83.16.50/ARTE_1/index.m3u8
 #EXTINF:-1 tvg-id="BemMaisTV.br@HD" tvg-name="Bem Mais TV [1080p]" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="🇧🇷 Educativos e Públicos",Bem Mais TV [1080p]
 #EXTVLCOPT:http-referrer=https://bemmaistv.com.br/
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
@@ -401,7 +401,7 @@ https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-id="TVPadreCicero.br@SD" tvg-name="TV Padre Cicero [720p]" tvg-logo="https://i.imgur.com/Y7b29VG.png" group-title="🇧🇷 Religiosos",TV Padre Cicero [720p]
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPaiEterno.br@SD" tvg-name="TV Pai Eterno [720p]" tvg-logo="https://i.imgur.com/iuoXchN.png" group-title="🇧🇷 Religiosos",TV Pai Eterno [720p]
-http://186.219.52.187/pai_eterno/index.m3u8
+https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTerceiroAnjo.br@SD" tvg-name="TV Terceiro Anjo [360p]" tvg-logo="https://i.imgur.com/PExKWNv.png" group-title="🇧🇷 Religiosos",TV Terceiro Anjo [360p]
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUniversal.br@SD" tvg-name="TV Universal [480p]" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="🇧🇷 Religiosos",TV Universal [480p]
@@ -501,13 +501,13 @@ https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
 https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaRusskiy.pt@SD" tvg-name="TV Mana Russkiy [1080p]" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="🇵🇹 Portugal",TV Mana Russkiy [1080p]
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVI.pt@SD" tvg-name="TVI [720p]" tvg-logo="https://i.imgur.com/H8Tgl7m.png" group-title="🇵🇹 Portugal",TVI [720p]
+#EXTINF:-1 tvg-id="TVI.pt@SD" tvg-name="TVI [720p]" tvg-logo="https://i.imgur.com/H9AZgJq.png" group-title="🇵🇹 Portugal",TVI [720p]
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 #EXTINF:-1 tvg-id="TVIFiccao.pt@SD" tvg-name="TVI Ficcao [720p]" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="🇵🇹 Portugal",TVI Ficcao [720p]
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
 #EXTINF:-1 tvg-id="TVIReality.pt@SD" tvg-name="TVI Reality [720p]" tvg-logo="https://i.imgur.com/C9rxqA5.png" group-title="🇵🇹 Portugal",TVI Reality [720p]
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
-#EXTINF:-1 tvg-id="VPlusTVI.pt@SD" tvg-name="V+ TVI [720p]" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/e/ef/V%2BTVI_Logo.png" group-title="🇵🇹 Portugal",V+ TVI [720p]
+#EXTINF:-1 tvg-id="VPlusTVI.pt@SD" tvg-name="V+ TVI [720p]" tvg-logo="https://i.imgur.com/HHHCHCT.png" group-title="🇵🇹 Portugal",V+ TVI [720p]
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
 #EXTINF:-1 tvg-id="WayTV.pt@SD" tvg-name="Way TV [1080p]" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" group-title="🇵🇹 Portugal",Way TV [1080p]
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
@@ -515,6 +515,8 @@ https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
 https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzangalaTV.ao@SD" tvg-name="Muzangala TV [1080p]" tvg-logo="https://i.imgur.com/fBeaJoS.png" group-title="🇦🇴 Angola",Muzangala TV [1080p]
 https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
+#EXTINF:-1 tvg-id="TVZimbo.ao@SD" tvg-name="TV Zimbo [1080p]" tvg-logo="https://i.imgur.com/SFD8CBh.png" group-title="🇦🇴 Angola",TV Zimbo [1080p]
+https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="EcoTV.mz@SD" tvg-name="EcoTV [1080i]" tvg-logo="https://i.imgur.com/1V6VENw.png" group-title="🇲🇿 Moçambique",EcoTV [1080i]
 #EXTVLCOPT:http-referrer=https://site.ecotv.co.mz/ecotv-mocambique-online
 https://streaming.ecotv.co.mz/hls/index.m3u8
